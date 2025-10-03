@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection - Aura Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'brand-gold': '#c09a5c',
+                        'brand-dark': '#111111',
+                        'brand-gray': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-white font-sans">
+
+    <!-- Header -->
+    <header class="sticky top-0 left-0 right-0 z-50 bg-brand-dark bg-opacity-80 backdrop-blur-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif text-brand-gold">Aura Automotive</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="experience.html" class="hover:text-brand-gold transition-colors">The Experience</a>
+                <a href="collection.html" class="text-brand-gold transition-colors">Our Collection</a>
+                <a href="events.html" class="hover:text-brand-gold transition-colors">Events</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="experience.html" class="block py-2 hover:text-brand-gold">The Experience</a>
+            <a href="collection.html" class="block py-2 text-brand-gold">Our Collection</a>
+            <a href="events.html" class="block py-2 hover:text-brand-gold">Events</a>
+            <a href="contact.html" class="block py-2 hover:text-brand-gold">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 pt-24 pb-20">
+        <section id="collection" class="py-20">
+            <h1 class="text-5xl font-serif text-brand-gold text-center mb-12">Our Curated Collection</h1>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Car Images -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1617083271583-47087a39565a?q=80&w=2835&auto=format&fit=crop" alt="Luxury Car 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Performance Coupe</h4>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1603584173873-fd23a2b7859c?q=80&w=2848&auto=format&fit=crop" alt="Luxury Car 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Grand Tourer</h4>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1555512132-be16c1175651?q=80&w=2835&auto=format&fit=crop" alt="Luxury Car 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Exotic Supercar</h4>
+                </div>
+                 <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1614026480424-a2494a46a6fd?q=80&w=2874&auto=format&fit=crop" alt="Luxury Car 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Luxury SUV</h4>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1588258384488-36c1e5491e1d?q=80&w=2874&auto=format&fit=crop" alt="Luxury Car 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Classic Convertible</h4>
+                </div>
+                 <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?q=80&w=2787&auto=format&fit=crop" alt="Luxury Car 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Electric Vision</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-gray border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 Aura Automotive. All Rights Reserved.</p>
+            <p class="text-sm text-gray-600 mt-2">Crafting automotive dreams in West Vancouver.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

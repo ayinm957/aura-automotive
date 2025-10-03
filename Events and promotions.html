@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Promotions - Aura Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'brand-gold': '#c09a5c',
+                        'brand-dark': '#111111',
+                        'brand-gray': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-white font-sans">
+
+    <!-- Header -->
+    <header class="sticky top-0 left-0 right-0 z-50 bg-brand-dark bg-opacity-80 backdrop-blur-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif text-brand-gold">Aura Automotive</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="experience.html" class="hover:text-brand-gold transition-colors">The Experience</a>
+                <a href="collection.html" class="hover:text-brand-gold transition-colors">Our Collection</a>
+                <a href="events.html" class="text-brand-gold transition-colors">Events</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="experience.html" class="block py-2 hover:text-brand-gold">The Experience</a>
+            <a href="collection.html" class="block py-2 hover:text-brand-gold">Our Collection</a>
+            <a href="events.html" class="block py-2 text-brand-gold">Events</a>
+            <a href="contact.html" class="block py-2 hover:text-brand-gold">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 pt-24 pb-20">
+        <section id="promotion" class="py-20">
+             <div class="text-center">
+                <h1 class="text-5xl font-serif text-brand-gold mb-4">Building Awareness</h1>
+                <p class="max-w-3xl mx-auto text-gray-300 mb-12">We connect with our community of entrepreneurs and professionals through targeted, exclusive engagements. Our goal is to build awareness and foster genuine relationships that grow through word-of-mouth.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                <div>
+                    <h3 class="text-3xl font-serif mb-4 text-brand-gold">Exclusive Partnerships & Events</h3>
+                    <p class="text-gray-400 mb-4">Aura Automotive is proud to partner with local country clubs and host private car shows and meets. These events provide a relaxed setting for enthusiasts to connect and experience our collection firsthand.</p>
+                    <p class="text-gray-400">Stay informed about our next private viewing or track day experience by joining our mailing list.</p>
+                </div>
+                <div class="relative h-64 md:h-80 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1556156649-7c4883a31c5a?q=80&w=2940&auto=format&fit=crop" class="w-full h-full object-cover" alt="Car event">
+                     <div class="absolute inset-0 bg-black opacity-40"></div>
+                </div>
+            </div>
+             <div class="grid md:grid-cols-2 gap-12 items-center">
+                 <div class="relative h-64 md:h-80 rounded-lg overflow-hidden order-last md:order-first">
+                    <img src="https://plus.unsplash.com/premium_photo-1661372543943-49d115e8f338?q=80&w=2940&auto=format&fit=crop" class="w-full h-full object-cover" alt="Blimp">
+                     <div class="absolute inset-0 bg-black opacity-40"></div>
+                </div>
+                 <div>
+                    <h3 class="text-3xl font-serif mb-4 text-brand-gold">Unforgettable Advertising</h3>
+                    <p class="text-gray-400 mb-4">We believe in making an impression. You may have seen our branding in the most unexpected of places—like the sky above Vancouver. Our blimp campaign is just one example of how we create a buzz that's as unique as our cars.</p>
+                    <p class="text-gray-400">We create moments people talk about, ensuring Aura Automotive is always part of the conversation.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-gray border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 Aura Automotive. All Rights Reserved.</p>
+            <p class="text-sm text-gray-600 mt-2">Crafting automotive dreams in West Vancouver.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

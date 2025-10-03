@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Automotive - Exclusive Luxury Vehicles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'brand-gold': '#c09a5c',
+                        'brand-dark': '#111111',
+                        'brand-gray': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Simple fade-in animation for elements */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-element {
+            animation: fadeIn 1s ease-out forwards;
+            opacity: 0;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white font-sans">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-brand-dark bg-opacity-80 backdrop-blur-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif text-brand-gold">Aura Automotive</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="experience.html" class="hover:text-brand-gold transition-colors">The Experience</a>
+                <a href="collection.html" class="hover:text-brand-gold transition-colors">Our Collection</a>
+                <a href="events.html" class="hover:text-brand-gold transition-colors">Events</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="experience.html" class="block py-2 hover:text-brand-gold">The Experience</a>
+            <a href="collection.html" class="block py-2 hover:text-brand-gold">Our Collection</a>
+            <a href="events.html" class="block py-2 hover:text-brand-gold">Events</a>
+            <a href="contact.html" class="block py-2 hover:text-brand-gold">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="h-screen bg-cover bg-center flex items-center justify-center relative" style="background-image: url('https://images.unsplash.com/photo-1541443131876-44b73de101c5?q=80&w=2940&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="text-center z-10 p-6 fade-in-element">
+            <h1 class="text-5xl md:text-7xl font-serif text-white mb-4">More Than a Car. It's an Experience.</h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-8">Discover Aura Automotive, West Vancouver's most exclusive destination for luxury vehicles.</p>
+            <a href="experience.html" class="bg-brand-gold text-brand-dark font-bold py-3 px-8 rounded-lg hover:bg-white transition-all duration-300">Begin the Dream</a>
+        </div>
+    </section>
+
+    <!-- Main Content Wrapper -->
+    <main class="container mx-auto px-6 py-20">
+
+        <!-- The Experience Section -->
+        <section id="experience" class="py-20 text-center">
+            <h2 class="text-4xl font-serif text-brand-gold mb-4">The Aura Experience</h2>
+            <p class="max-w-3xl mx-auto text-gray-300 mb-12">We believe acquiring a luxury vehicle should feel as good as driving one. We've crafted a dealership experience that is comfortable, exclusive, and feels like home—so unreal, it's a dream.</p>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Exclusive Lounge</h3>
+                    <p class="text-gray-400">Relax in our private lounge with complimentary food service and refreshments. Your comfort is our priority from the moment you arrive.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 20 20" fill="currentColor"><path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Loyalty Perks</h3>
+                    <p class="text-gray-400">Ownership has its privileges. Our clients enjoy complimentary services, priority access to new arrivals, and invitations to exclusive events.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 20 20" fill="currentColor"><path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" /><path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Spotlight Showroom</h3>
+                    <p class="text-gray-400">Our vehicles are art. We present them as such. Each car is showcased under dramatic spotlights in a dark, gallery-style showroom for an unforgettable viewing.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Collection Section -->
+        <section id="collection" class="py-20">
+            <h2 class="text-4xl font-serif text-brand-gold text-center mb-12">Our Curated Collection</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Placeholder Car Images -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1617083271583-47087a39565a?q=80&w=2835&auto=format&fit=crop" alt="Luxury Car 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Performance Coupe</h4>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1603584173873-fd23a2b7859c?q=80&w=2848&auto=format&fit=crop" alt="Luxury Car 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Grand Tourer</h4>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1555512132-be16c1175651?q=80&w=2835&auto=format&fit=crop" alt="Luxury Car 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <h4 class="absolute bottom-4 left-4 text-xl font-bold">Exotic Supercar</h4>
+                </div>
+            </div>
+             <div class="text-center mt-12">
+                <a href="collection.html" class="bg-brand-gold text-brand-dark font-bold py-3 px-8 rounded-lg hover:bg-white transition-all duration-300">View Full Collection</a>
+            </div>
+        </section>
+
+        <!-- Promotion & Events Section -->
+        <section id="promotion" class="py-20 bg-brand-gray -mx-6 px-6 rounded-lg">
+             <div class="text-center">
+                <h2 class="text-4xl font-serif text-brand-gold mb-4">Building Awareness</h2>
+                <p class="max-w-3xl mx-auto text-gray-300 mb-12">We connect with our community of entrepreneurs and professionals through targeted, exclusive engagements.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-serif mb-4 text-brand-gold">Exclusive Partnerships & Events</h3>
+                    <p class="text-gray-400">Aura Automotive is proud to partner with local country clubs and host private car shows and meets. These events provide a relaxed setting for enthusiasts to connect and experience our collection firsthand.</p>
+                </div>
+                <div class="relative h-64 md:h-80 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1556156649-7c4883a31c5a?q=80&w=2940&auto=format&fit=crop" class="w-full h-full object-cover" alt="Car event">
+                     <div class="absolute inset-0 bg-black opacity-40"></div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="events.html" class="bg-brand-gold text-brand-dark font-bold py-3 px-8 rounded-lg hover:bg-white transition-all duration-300">Discover Our Events</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-gray border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 Aura Automotive. All Rights Reserved.</p>
+            <p class="text-sm text-gray-600 mt-2">Crafting automotive dreams in West Vancouver.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Aura Experience - Aura Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'brand-gold': '#c09a5c',
+                        'brand-dark': '#111111',
+                        'brand-gray': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-white font-sans">
+
+    <!-- Header -->
+    <header class="sticky top-0 left-0 right-0 z-50 bg-brand-dark bg-opacity-80 backdrop-blur-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif text-brand-gold">Aura Automotive</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="experience.html" class="text-brand-gold transition-colors">The Experience</a>
+                <a href="collection.html" class="hover:text-brand-gold transition-colors">Our Collection</a>
+                <a href="events.html" class="hover:text-brand-gold transition-colors">Events</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="experience.html" class="block py-2 text-brand-gold">The Experience</a>
+            <a href="collection.html" class="block py-2 hover:text-brand-gold">Our Collection</a>
+            <a href="events.html" class="block py-2 hover:text-brand-gold">Events</a>
+            <a href="contact.html" class="block py-2 hover:text-brand-gold">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 pt-24 pb-20">
+        <section id="experience" class="py-20 text-center">
+            <h1 class="text-5xl font-serif text-brand-gold mb-4">The Aura Experience</h1>
+            <p class="max-w-3xl mx-auto text-gray-300 mb-12">We believe acquiring a luxury vehicle should feel as good as driving one. We've crafted a dealership experience that is comfortable, exclusive, and feels like home—so unreal, it's a dream.</p>
+            
+            <div class="grid md:grid-cols-3 gap-12 text-left">
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Exclusive Lounge</h3>
+                    <p class="text-gray-400">Relax in our private lounge with complimentary food service and refreshments. Your comfort is our priority from the moment you arrive. Discuss your desires with our concierges in a pressure-free environment.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" viewBox="0 0 20 20" fill="currentColor"><path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Loyalty Perks</h3>
+                    <p class="text-gray-400">Ownership has its privileges. Our clients enjoy complimentary services, priority access to new arrivals, and invitations to exclusive events. We value our relationship with you long after you drive away.</p>
+                </div>
+                <div class="bg-brand-gray p-8 rounded-lg shadow-lg">
+                    <div class="text-brand-gold mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" viewBox="0 0 20 20" fill="currentColor"><path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" /><path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" /></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Spotlight Showroom</h3>
+                    <p class="text-gray-400">Our vehicles are art. We present them as such. Each car is showcased under dramatic spotlights in a dark, gallery-style showroom for an unforgettable and immersive viewing experience.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-gray border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 Aura Automotive. All Rights Reserved.</p>
+            <p class="text-sm text-gray-600 mt-2">Crafting automotive dreams in West Vancouver.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
